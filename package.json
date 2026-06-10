@@ -1,6 +1,6 @@
 {
   "name": "@cagov/11ty-build-system",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "license": "MIT",
   "description": "An 11ty plugin to implement @cagov's standard build system for 11ty sites.",
   "main": "index.js",
@@ -21,9 +21,9 @@
   "dependencies": {
     "chalk": "^4.1.2",
     "clean-css": "^5.2.2",
-    "esbuild": "^0.14.3",
+    "esbuild": "^0.28.0",
     "glob": "^7.2.0",
-    "html-minifier": "^4.0.0",
+    "html-minifier-terser": "^7.2.0",
     "minimatch": "^3.0.4",
     "postcss": "^8.3.9",
     "rollup": "^3.20.2",
@@ -31,6 +31,11 @@
   },
   "peerDependencies": {
     "@11ty/eleventy": "^2.0.0-alpha"
+  },
+  "overrides": {
+    "@11ty/eleventy": {
+      "markdown-it": "^14.1.1"
+    }
   },
   "devDependencies": {
     "@open-wc/eslint-config": "^4.3.0",
