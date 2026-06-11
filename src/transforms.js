@@ -1,10 +1,10 @@
-const htmlmin = require('html-minifier');
+const htmlmin = require('html-minifier-terser');
 
-const minifyHTML = (html, outputPath) => {
+const minifyHTML = async (html, outputPath) => {
   let processedHTML = html;
 
   if (!outputPath || outputPath.endsWith('.html')) {
-    processedHTML = htmlmin.minify(processedHTML, {
+    processedHTML = await htmlmin.minify(processedHTML, {
       useShortDoctype: true,
       removeComments: true,
       collapseWhitespace: true,
